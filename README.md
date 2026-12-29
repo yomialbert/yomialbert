@@ -12,3 +12,5 @@ I'm experienced in managing and prioritising support tickets, taking ownership o
 
 I'm comfortable working independently, supporting users remotely and onsite, and adapting to changing business priorities. I also take a proactive approach to identifying recurring issues and opportunities for improvement.
 
+# CORE TECHNICAL SKILLS <img width="468" height="22" alt="image" src="https://github.com/user-attachments/assets/28e2ee72-6714-4581-b76a-b62c482b8f9f" />
+
