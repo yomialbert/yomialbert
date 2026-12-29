@@ -12,7 +12,7 @@ I'm experienced in managing and prioritising support tickets, taking ownership o
 
 I'm comfortable working independently, supporting users remotely and onsite, and adapting to changing business priorities. I also take a proactive approach to identifying recurring issues and opportunities for improvement.
 
-# CORE TECHNICAL SKILLS
+# Core Technical Skills
 Cloud & Azure: Azure VMs | Virtual Networks | Azure Storage | RBAC | Azure Monitor | Azure Backup | Azure SQL
 Microsoft 365 & Identity: Microsoft 365 | Microsoft Entra ID | Active Directory | Exchange Online | Microsoft Intune | Windows Autopilot | SCCM
 Infrastructure & Networking: Windows Server | SQL Server | Hyper-V | DNS | DHCP | TCP/IP | VPN 
