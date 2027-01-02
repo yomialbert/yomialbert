@@ -102,7 +102,7 @@ Explore my hands-on implementation of a hybrid enterprise environment, integrati
         </tr>
         <tr>
             <td>
-                <a href="https://github.com/yomialbert/terraform-on-azure-cloud">
+                <a href="https://github.com/yomialbert/terraform-on-azure-">
                     Terraform on Azure – Cloud Infrastructure
                 </a>
             </td>
