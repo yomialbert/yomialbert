@@ -19,3 +19,38 @@ Infrastructure & Networking: Windows Server | SQL Server | Hyper-V | DNS | DHCP 
 IT Support: Windows 10/11 | ServiceNow | Incident Management | Endpoint Support | User Lifecycle Management
 Infrastructure as Code & Version Control: Terraform | Git | GitHub 
 Scripting & Automation: PowerShell | Azure CLI
+
+# Watch My Technical Demonstrations On Loom
+<h3> Hybrid Infrastructure & Cloud Integration </h3> 
+
+<a href="https://www.loom.com/playlists/a6aa7184-49ae-4694-80e2-42b7ff4bf350/view"
+   target="_blank"
+   rel="noopener noreferrer"
+   style="text-decoration: none;">
+    <span style="color: #e63946;">▶</span> Watch Hybrid Playlist
+</a>
+
+Explore my hands-on implementation of a hybrid enterprise environment, integrating on-premises infrastructure with Microsoft cloud services.
+<ul>
+    <li>Windows Server &amp; Active Directory Domain Services (AD DS)</li>
+    <li>Organisational Units, Security Groups &amp; User Management</li>
+    <li>Windows 11 Domain Join</li>
+    <li>Group Policy Management &amp; Endpoint Security</li>
+    <li>Windows Local Administrator Password Solution (LAPS)</li>
+    <li>Automated Network Drive Mapping &amp; NTFS Permissions</li>
+    <li>Active Directory Delegation &amp; Helpdesk Administration</li>
+    <li>Hybrid Identity with Microsoft Entra Connect</li>
+    <li>On-premises Active Directory &amp; Entra ID Synchronisation</li>
+</ul>
+
+
+<h3> Microsoft Intune and Windows Autopilot </h3>
+<a href="https://www.loom.com/share/f66ec3b2bc774648a98fe4bfd5b73916" target="_blank" rel="noopener noreferrer">
+    <span style="color: #e63946;">▶</span> Watch Me On Intune and Autopilot
+</a>
+<ul>
+    <li>Microsoft Intune &amp; Windows Device Enrolment</li>
+    <li>Dynamic Security Groups &amp; Membership Rules</li>
+    <li>Windows Autopilot Device Registration</li>
+</ul>
+
