@@ -1,6 +1,6 @@
 # System Administration & Cloud Infrastructure
 
-IT Support Engineer with over five years of experience providing first and second-line technical support across on-premises, cloud and hybrid environments.
+## Azure | Microsoft 365 | Terraform | Power Shell | Azure DevOps CI/CD | On-prem, Cloud, Hybrid environments.
 
 My technical expertise includes Windows 10 and 11, Windows Server, Active Directory, Microsoft Entra ID and Microsoft 365, including Microsot Intune, Windows Autopilot, Exchange Online, SharePoint, Teams and OneDrive.
 
