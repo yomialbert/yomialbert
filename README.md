@@ -54,3 +54,106 @@ Explore my hands-on implementation of a hybrid enterprise environment, integrati
     <li>Windows Autopilot Device Registration</li>
 </ul>
 
+
+
+ # Lab Portfolio
+ 
+   <table>
+    <thead>
+        <tr>
+            <th>Project</th>
+            <th>Implementation &amp; Technical Capabilities</th>
+            <th>Technology Stack</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <a href="https://github.com/yomialbert/azure-vm-rbac-budget-terraform">
+                    Azure VM RBAC &amp; Budget Management
+                </a>
+            </td>
+            <td>
+                Infrastructure as Code deployment of Azure virtual machines with role-based access control and budget management. Demonstrates secure resource access, cost governance and automated cloud provisioning.
+            </td>
+            <td>Terraform · Azure · Azure RBAC · Azure Cost Management</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/yomialbert/azure-vm-with-AD-extension">
+                    Azure VM &amp; Active Directory Integration
+                </a>
+            </td>
+            <td>
+                Azure virtual machine deployment using Terraform with Active Directory integration through VM extensions. Demonstrates automated VM provisioning and Windows Server domain integration.
+            </td>
+            <td>Terraform · Azure VMs · Windows Server · Active Directory</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/yomialbert/virtual-networks-secure-storage-with-Terraform">
+                    Secure Virtual Networks &amp; Private Storage
+                </a>
+            </td>
+            <td>
+                Terraform deployment of Azure virtual networks, secured storage accounts and private endpoints. Demonstrates private connectivity, network security and restricted public access to storage resources.
+            </td>
+            <td>Terraform · Azure VNet · Storage Account · Private Endpoint</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/yomialbert/terraform-on-azure-cloud">
+                    Terraform on Azure – Cloud Infrastructure
+                </a>
+            </td>
+            <td>
+                End-to-end Azure infrastructure deployment and management using Terraform. Demonstrates Infrastructure as Code, automated resource provisioning, cloud networking and infrastructure lifecycle management.
+            </td>
+            <td>Terraform · HCL · Microsoft Azure · Azure CLI</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/yomialbert/Azure-Monitoring-Automation">
+                    Azure Monitoring &amp; Automation
+                </a>
+            </td>
+            <td>
+                PowerShell-based automation for Azure monitoring and infrastructure administration. Demonstrates resource monitoring, operational reporting and automated cloud management tasks.
+            </td>
+            <td>PowerShell · Azure Monitor · Microsoft Azure · Azure CLI</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/yomialbert/Storage-Bsckup-and-Recovery">
+                    Azure Storage, Backup &amp; Recovery
+                </a>
+            </td>
+            <td>
+                PowerShell-based implementation of Azure storage, backup and recovery solutions. Demonstrates data protection, backup administration and recovery procedures.
+            </td>
+            <td>PowerShell · Azure Storage · Backup &amp; Recovery</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/yomialbert/Compute-and-High-Availability">
+                    Azure Compute &amp; High Availability
+                </a>
+            </td>
+            <td>
+                Azure compute infrastructure deployment using PowerShell, including virtual machines, Azure Load Balancer, health probes, Virtual Machine Scale Sets and autoscaling. Demonstrates resilient, scalable and highly available cloud infrastructure.
+            </td>
+            <td>PowerShell · Azure VMs · Azure Load Balancer · VMSS · Autoscaling</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://github.com/yomialbert/azure-hub-spoke-powershell">
+                    Azure Hub-and-Spoke Network Architecture
+                </a>
+            </td>
+            <td>
+                Implementation of Azure hub-and-spoke network architecture using PowerShell. Demonstrates network segmentation, virtual network peering, centralised network management and secure communication between network environments.
+            </td>
+            <td>PowerShell · Azure VNet · VNet Peering · Azure Networking</td>
+        </tr>
+    </tbody>
+</table>
